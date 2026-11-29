@@ -147,7 +147,7 @@ Responsive food ordering interface with menu display and friendly ordering flow.
 ### 📝 Online Exam System
 Exam interface with question navigation and timer-based interaction.
 
-`JavaScript` `HTML` `CSS`
+`TypeScript` `HTML` `CSS` `TailwindCss` `Express` `Node` `PostgressSql`
 
 </td>
 <td width="50%" valign="top">
